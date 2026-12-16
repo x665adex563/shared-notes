@@ -1,5 +1,6 @@
 ---
 2026 10 13 created
+2026 11 10 updated
 ---
 
 GOOGLE擴充功能 - Chrome 線上應用程式商店
@@ -32,3 +33,6 @@ News Feed Eradicator
 
 Video Download Helper
 下載影片(要按播放才抓的到影片)，每 2 hr 能下載一次
+
+Lee-Su-Threads 哩速隨 你是誰
+把 threads 的帳號旁邊顯示來源的小工具(安裝了就會自動生效)

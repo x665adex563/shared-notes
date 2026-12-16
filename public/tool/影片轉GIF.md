@@ -1,0 +1,6 @@
+2026 11 13 created
+
+影片轉GIF
+
+Adobe Express 線上轉檔
+https://new.express.adobe.com/tools/convert-to-gif?referrer=https%3A%2F%2Fwww.google.com%2F&url=%2Ftw%2Fexpress%2Ffeature%2Fvideo%2Fconvert%2Fvideo-to-gif&placement=ax-columns-1&locale=zh-TW&contentRegion=tw%3Fecid%3D41636563309008172224202135449894310154&%24web_only=true&_branch_match_id=1422883957894256738&_branch_referrer=H4sIAAAAAAAAAzVPTUvEMBT8Ne0t%2FUjS7nahiKhlz4sgniRNX9uwaV5I0s3qwd9uRIQHMwzMvJk1BOtPZSkmHMFb4a4WfSARxkJYW2hlriWUh%2FeXC%2BjPc3MeHxzM4By4fv21Zuwxo0O6GGOxIC4aColbEnKJJoAJF1gUmj7EjA0g1ZSxZ163rG1axqquqo71gVLKaUVr1nDeHTvO6qpueG61kLCliF7ciUS9b8aTOtcohYb%2BayWvb%2FnudJ%2BepXQ6wN068D6xGUTYHSR2UxNgwlTmBi78KyQgWdScf%2F%2BtUWb5GB1Gn2Y9rQ43%2BAEyZBJPGAEAAA%3D%3D&pageId=ea5df996-703f-44d8-95dc-2b52ea387db9
