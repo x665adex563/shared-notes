@@ -1,4 +1,5 @@
 /site/
 frontend/node_modules/
+project/frontend/node_modules/
 __pycache__/
 *.pyc
